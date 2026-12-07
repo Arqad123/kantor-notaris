@@ -4,6 +4,7 @@ const os = require('os');
 const info = require('./data/info.json');
 
 const app = express();
+require('./lib/auth')(app, { brand: 'Kantor Notaris Andi Rahmah, S.H., M.Kn.', warna: '#3b3b58', slogan: 'Akta dan dokumen klien tersimpan di satu tempat dan bisa diakses staf dari mana saja.', loginBg: '', aksi: {} });
 app.use(express.static(__dirname + '/public'));
 const PORT = process.env.PORT || 5001;
 const HOST = process.env.HOST || '0.0.0.0';
@@ -18,7 +19,7 @@ app.get('/', (req, res) => {
   res.send(`<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Kantor Notaris Andi Rahmah, S.H., M.Kn.</title><link rel="stylesheet" href="/style.css"></head><body>
     <div class="head"><div class="in"><div class="logo">Kantor Notaris Andi Rahmah, S.H., M.Kn.<small>Ruang Berkas Klien</small></div>
-    <div class="tabs"><a class="on" href="/">Beranda</a><a href="${NC}" target="_blank">Dokumen</a><a href="/health">Status</a></div></div></div>
+    <div class="tabs"><a class="on" href="/">Beranda</a><a href="${NC}" target="_blank">Dokumen</a><a href="/health">Status</a></div></div></div><section class="hero"><div class="hin"><div><h2>Ruang Berkas Kantor</h2><p>Akta dan dokumen klien tersimpan di satu tempat dan bisa diakses staf dari mana saja.</p><div class="chips"><span>SK Kemenkumham</span><span>Senin&ndash;Jumat</span><span>Akses staf saja</span></div></div><svg viewBox="0 0 150 150"><rect x="72" y="25" width="6" height="95"/><rect x="40" y="118" width="70" height="8" rx="3"/><rect x="25" y="38" width="100" height="6"/><path d="M30 44l-18 40h36zM120 44l-18 40h36z"/></svg></div></section>
     <div class="wrap"><div>
       <div class="box"><h3>Folder Berkas</h3><table><tr><th>Folder</th><th>Akses</th><th></th></tr>${baris}</table></div>
       <div class="box"><h3>Pengumuman</h3><ul class="news">${news}</ul></div></div>
