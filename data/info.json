@@ -1,0 +1,28 @@
+{
+  "rak": [
+    {
+      "nama": "Akta Klien",
+      "isi": "Draf dan salinan akta per klien",
+      "akses": "Notaris &amp; staf",
+      "folder": 0
+    },
+    {
+      "nama": "Template Akta",
+      "isi": "Template jual beli, hibah, pendirian PT",
+      "akses": "Semua staf (baca saja)",
+      "folder": 1
+    }
+  ],
+  "berita": [
+    [
+      "3 Des 2026",
+      "Berkas lama dipindah ke Nextcloud",
+      "Lemari arsip fisik ditutup akhir bulan."
+    ],
+    [
+      "25 Nov 2026",
+      "Format nama berkas baru",
+      "Gunakan NamaKlien_JenisAkta_Tanggal."
+    ]
+  ]
+}
